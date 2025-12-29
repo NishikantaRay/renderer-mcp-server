@@ -1,0 +1,57 @@
+{
+  "name": "renderer-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Renderer framework - helps users explore, configure, and customize their portfolios",
+  "type": "module",
+  "main": "./build/index.js",
+  "bin": {
+    "renderer-mcp": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "dev": "tsc --watch",
+    "clean": "rm -rf build",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "renderer",
+    "portfolio",
+    "github",
+    "documentation",
+    "toml",
+    "configuration",
+    "ai-assistant"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NishikantaRay/renderer-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NishikantaRay/renderer-mcp-server/issues"
+  },
+  "homepage": "https://github.com/NishikantaRay/renderer-mcp-server#readme",
+  "author": "Nishikanta Ray",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@octokit/rest": "^20.0.2",
+    "toml": "^3.0.0",
+    "marked": "^11.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "typescript": "^5.3.3"
+  }
+}
